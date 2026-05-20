@@ -237,21 +237,97 @@
     .foot-grid{grid-template-columns:1fr 1fr}
   }
   @media(max-width:760px){
+    /* nav */
     nav ul{display:none}
     .burger{display:block}
-    nav.mobile-open ul{display:flex;position:absolute;top:100%;left:0;right:0;flex-direction:column;background:var(--paper);border-bottom:1px solid var(--line);padding:18px 24px;gap:6px}
+    nav.mobile-open ul{display:flex;position:absolute;top:100%;left:0;right:0;flex-direction:column;background:var(--paper);border-bottom:1px solid var(--line);padding:18px 22px;gap:6px}
     nav.mobile-open ul a{display:block;padding:13px 0;border:none}
     .nav-phone{display:none}
     .brand small{display:none}
     .brand b{font-size:17px}
-    .nav .wrap{gap:10px;padding:13px 18px}
-    .nav-cta .btn{padding:11px 14px;font-size:12px}
+    .brand .mark{width:44px;height:44px}
+    .nav .wrap{gap:10px;padding:12px 18px}
+    .nav-cta{gap:8px}
+    .nav-cta .btn{padding:10px 13px;font-size:12px;letter-spacing:.04em}
+    /* topbar */
+    .topbar{font-size:13px}
+    .topbar .wrap{padding:8px 18px;gap:6px 14px}
+    .tb-note{display:none}
+    /* tighter horizontal padding */
+    .wrap{padding:0 18px}
+    /* section + sec-head */
+    section{padding:54px 0}
+    .sec-head{margin-bottom:30px}
+    .sec-head h2{font-size:26px;line-height:1.18}
+    .sec-head p{font-size:15.5px}
+    .eyebrow{font-size:12px;letter-spacing:.16em}
+    /* hero */
+    .hero-text{padding:40px 0 30px}
+    .hero h1{font-size:30px;margin:12px 0;line-height:1.16}
+    .hero p.lede{font-size:16.5px;margin-bottom:22px}
+    .hero-cta{gap:10px;margin-bottom:22px}
+    .hero-cta .btn{width:100%;justify-content:center;padding:13px 18px;font-size:14px}
+    .hero-trust{gap:14px;padding-top:18px}
+    .ht{gap:9px;font-size:13px}
+    .ht b{font-size:14.5px}
+    .ht svg{width:22px;height:22px}
+    .hero-photo{min-height:230px}
+    /* stats */
     .stats .wrap{grid-template-columns:1fr 1fr}
-    .stat{border-right:none;border-bottom:1px solid rgba(255,255,255,.25)}
+    .stat{border-right:none;border-bottom:1px solid rgba(255,255,255,.25);padding:18px 12px}
+    .stat b{font-size:18px}
+    .stat span{font-size:11.5px;letter-spacing:.08em}
+    /* who we serve cards */
+    .serves{padding:26px 22px}
+    .serves h3{font-size:20px}
+    .serves p{font-size:14.5px}
+    .serves .srv-ic{width:56px;height:56px;margin-bottom:14px}
+    /* services + repeating grids */
     .svc-grid,.steps,.rev-grid,.form-row,.foot-grid{grid-template-columns:1fr}
+    .svc img{height:200px}
+    .svc-body{padding:22px}
+    .svc h3{font-size:19px}
+    .svc p{font-size:14.5px}
+    /* why us */
+    .why-photo,.why-photo img{min-height:240px}
+    .why-item{gap:14px}
+    .why-item .wi-ic{width:42px;height:42px}
+    .why-item h3{font-size:17px}
+    .why-item p{font-size:14.5px}
+    /* how it works */
+    .step{padding:26px 22px}
+    .step h3{font-size:19px}
+    .step::before{width:42px;height:42px;font-size:21px;margin-bottom:12px}
+    /* reviews */
+    .rev{padding:24px}
+    .rev p{font-size:15px}
+    /* area + map */
+    .map-box,.map-box iframe{min-height:260px}
+    .area-list li{font-size:15px}
+    /* cta band */
+    .ctaband{padding:54px 0}
+    .ctaband h2{font-size:24px}
+    .ctaband p{font-size:16px}
+    .ctaband .btn-row{gap:10px;flex-direction:column;align-items:stretch}
+    .ctaband .btn{padding:13px 20px;font-size:14px;justify-content:center}
+    /* contact + form */
+    .contact-grid{gap:32px}
+    .ci-row{gap:12px}
+    form{padding:24px 20px}
+    .fld label{font-size:13px}
+    .fld input,.fld select,.fld textarea{padding:11px 13px;font-size:15.5px}
+    /* faq */
+    .qa button{padding:18px 20px;font-size:15px;gap:12px}
+    .qa .ans{padding:0 20px}
+    .qa .ans p{font-size:14.5px;padding-bottom:18px}
+    /* footer */
+    footer{padding:46px 0 20px}
+    .foot-grid{gap:28px;padding-bottom:30px}
+    .foot-bottom{font-size:12px;gap:6px}
+    /* call bar + body */
     .callbar{display:flex}
+    .callbar a{font-size:14px;padding:13px}
     body{padding-bottom:54px}
-    section{padding:58px 0}
   }
 </style>
 </head>
